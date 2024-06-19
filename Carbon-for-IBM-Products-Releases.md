@@ -2,9 +2,6 @@ The Carbon for IBM Products library follows a bi-weekly release schedule. A `min
 
 For Carbon for IBM Products v1, which is now in its maintenance phase, `minor` and `patch` versions will be released as needed.
 
-> [!NOTE]  
-> Releases on Fridays are generally avoided, so the full release takes place on the following Monday.
-
 ## Schedule
 | Code freeze | Release date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
