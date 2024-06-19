@@ -8,17 +8,17 @@ For Carbon for IBM Products v1, which is now in its maintenance phase, `minor` a
 ## Schedule
 | Code freeze | Release date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
-| Jun 21, 2024 | Jul 1, 2024 | 2.44.0 | Unreleased |
-| Jul 5, 2024 | Jul 15, 2024 | 2.45.0 | Unreleased |
-| Jul 19, 2024 | Jul 29, 2024 | 2.46.0 | Unreleased |
-| Aug 2, 2024 | Aug 12, 2024 | 2.47.0 | Unreleased |
-| Aug 16, 2024 | Aug 26, 2024 | 2.48.0 | Unreleased |
-| Aug 30, 2024 | Sep 9, 2024 | 2.49.0 | Unreleased |
-| Sep 13, 2024 | Sep 23, 2024 | 2.50.0 | Unreleased |
-| Sep 27, 2024 | Oct 7, 2024 | 2.51.0 | Unreleased |
-| Oct 11, 2024 | Oct 21, 2024 | 2.52.0 | Unreleased |
-| Oct 25, 2024 | Nov 4, 2024 | 2.53.0 | Unreleased |
-| Nov 8, 2024 | Nov 18, 2024 | 2.54.0 | Unreleased |
-| Nov 22, 2024 | Dec 2, 2024 | 2.55.0 | Unreleased |
-| Dec 6, 2024 | Dec 16, 2024 | 2.56.0 | Unreleased |
-| Dec 20, 2024 | Dec 30, 2024 | 2.57.0 | Unreleased |
+| Jun 24, 2024 | Jul 3, 2024 | 2.44.0 | Unreleased |
+| Jul 8, 2024 | Jul 17, 2024 | 2.45.0 | Unreleased |
+| Jul 22, 2024 | Jul 31, 2024 | 2.46.0 | Unreleased |
+| Aug 5, 2024 | Aug 14, 2024 | 2.47.0 | Unreleased |
+| Aug 19, 2024 | Aug 28, 2024 | 2.48.0 | Unreleased |
+| Sep 3, 2024 | Sep 11, 2024 | 2.49.0 | Unreleased |
+| Sep 16, 2024 | Sep 25, 2024 | 2.50.0 | Unreleased |
+| Sep 30, 2024 | Oct 9, 2024 | 2.51.0 | Unreleased |
+| Oct 14, 2024 | Oct 23, 2024 | 2.52.0 | Unreleased |
+| Oct 28, 2024 | Nov 6, 2024 | 2.53.0 | Unreleased |
+| Nov 11, 2024 | Nov 20, 2024 | 2.54.0 | Unreleased |
+| Nov 25, 2024 | Dec 4, 2024 | 2.55.0 | Unreleased |
+| Dec 9, 2024 | Dec 18, 2024 | 2.56.0 | Unreleased |
+| Dec 23, 2024 | Jan 8, 2024 | 2.57.0 | Unreleased |
