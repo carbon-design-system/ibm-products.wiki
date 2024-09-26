@@ -11,7 +11,7 @@ For Carbon for IBM Products v1, which is now in its maintenance phase, `minor` a
 | Aug 5, 2024  | Aug 14, 2024 | 2.47.0 | Released |
 | Aug 19, 2024 | Aug 28, 2024 | 2.48.0 | Released |
 | Sep 3, 2024  | Sep 11, 2024 | 2.49.0 | Released |
-| Sep 16, 2024 | Sep 25, 2024 | 2.50.0 | Unreleased |
+| Sep 16, 2024 | Sep 25, 2024 | 2.50.0 | Released |
 | Sep 30, 2024 | Oct 9, 2024  | 2.51.0 | Unreleased |
 | Oct 14, 2024 | Oct 23, 2024 | 2.52.0 | Unreleased |
 | Oct 28, 2024 | Nov 6, 2024  | 2.53.0 | Unreleased |
