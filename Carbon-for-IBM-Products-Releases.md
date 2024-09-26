@@ -19,3 +19,10 @@ For Carbon for IBM Products v1, which is now in its maintenance phase, `minor` a
 | Nov 25, 2024 | Dec 4, 2024  | 2.55.0 | Unreleased |
 | Dec 9, 2024  | Dec 18, 2024 | 2.56.0 | Unreleased |
 | Dec 23, 2024 | Jan 8, 2024  | 2.57.0 | Unreleased |
+
+## Rotation
+
+| Slot | Lead | Sidekick | Shadow |
+| :--- | :----| :------- | :----- |
+| TBD | TDB | TBD | TBD |
+
