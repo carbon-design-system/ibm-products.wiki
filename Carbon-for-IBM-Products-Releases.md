@@ -22,7 +22,9 @@ For Carbon for IBM Products v1, which is now in its maintenance phase, `minor` a
 
 ## Rotation
 
-| Codename | Lead | Co-lead | sidekicks |
+Refer to the [Publishing Release docs](https://github.com/carbon-design-system/ibm-products/blob/main/docs/guides/publishing-releases.md#process) for guides on how to perform each release process.
+
+| Codename | Lead | Co-lead | Sidekick |
 | :--- | :----| :------- | :----- |
 | Alpha | Matt | David| Nandan |
 | Beta | David | Elysia | Afsal |
