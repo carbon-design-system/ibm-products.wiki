@@ -24,7 +24,7 @@ For Carbon for IBM Products v1, which is now in its maintenance phase, `minor` a
 
 | Codename | Lead | Co-lead | sidekicks |
 | :--- | :----| :------- | :----- |
-| TBD | Matt | David| Nandan |
-| TBD | David | Elysia | Afsal |
-| TBD | Elysia | Amal | Anamika |
-| TBD | Amal | Matt | Sangeetha |
+| Alpha | Matt | David| Nandan |
+| Beta | David | Elysia | Afsal |
+| Gamma | Elysia | Amal | Anamika |
+| Delta | Amal | Matt | Sangeetha |
