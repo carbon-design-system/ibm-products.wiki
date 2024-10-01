@@ -22,7 +22,9 @@ For Carbon for IBM Products v1, which is now in its maintenance phase, `minor` a
 
 ## Rotation
 
-| Slot | Lead | Sidekick | Shadow |
+| Codename | Lead | Co-lead | sidekicks |
 | :--- | :----| :------- | :----- |
-| TBD | TDB | TBD | TBD |
-
+| TBD | Matt | David| Nandan |
+| TBD | David | Elysia | Afsal |
+| TBD | Elysia | Amal | Anamika |
+| TBD | Amal | Matt | Sangeetha |
