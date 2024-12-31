@@ -3,22 +3,42 @@ The Carbon for IBM Products library follows a bi-weekly release schedule. A `min
 For Carbon for IBM Products v1, which is now in its maintenance phase, `minor` and `patch` versions will be released as needed.
 
 ## Schedule
+
 | Code freeze  | Release date | Version | Status |
 | :----------- | :----------- | :------ | :----- |
-| Jun 24, 2024 | Jul 3, 2024  | 2.44.0 | Released |
-| Jul 8, 2024  | Jul 17, 2024 | 2.45.0 | Released |
-| Jul 22, 2024 | Jul 31, 2024 | 2.46.0 | Released |
-| Aug 5, 2024  | Aug 14, 2024 | 2.47.0 | Released |
-| Aug 19, 2024 | Aug 28, 2024 | 2.48.0 | Released |
-| Sep 3, 2024  | Sep 11, 2024 | 2.49.0 | Released |
-| Sep 16, 2024 | Sep 25, 2024 | 2.50.0 | Released |
-| Sep 30, 2024 | Oct 9, 2024  | 2.51.0 | Released |
-| Oct 14, 2024 | Oct 23, 2024 | 2.52.0 | Released |
-| Oct 28, 2024 | Nov 6, 2024  | 2.53.0 | Released |
-| Nov 11, 2024 | Nov 20, 2024 | 2.54.0 | Released |
-| Nov 25, 2024 | Dec 4, 2024  | 2.55.0 | Released |
-| Dec 9, 2024  | Dec 18, 2024 | 2.56.0 | Released |
 | Dec 23, 2024 | Jan 8, 2024  | 2.57.0 | **Prerelease** |
+
+### 2025
+
+| Code freeze  | Release date | Version | Status |
+| :----------- | :----------- | :------ | :----- |
+| Jan 13, 2025 | Jan 22, 2025 | 2.58.0 | Unreleased |
+| Jan 27, 2025 | Feb 5, 2025  | 2.59.0 | Unreleased |
+| Feb 10, 2025 | Feb 19, 2025 | 2.60.0 | Unreleased |
+| Feb 24, 2025 | Mar 5, 2025  | 2.61.0 | Unreleased |
+| Mar 10, 2025 | Mar 19, 2025 | 2.62.0 | Unreleased |
+| Mar 24, 2025 | Apr 2, 2025  | 2.63.0 | Unreleased |
+| Apr 7, 2025  | Apr 16, 2025 | 2.64.0 | Unreleased |
+| Apr 21, 2025 | Apr 30, 2025 | 2.65.0 | Unreleased |
+| May 5, 2025  | May 14, 2025 | 2.66.0 | Unreleased |
+| May 19, 2025 | May 28, 2025 | 2.67.0 | Unreleased |
+| Jun 2, 2025  | Jun 11, 2025 | 2.68.0 | Unreleased |
+| Jun 16, 2025 | Jun 25, 2025 | 2.69.0 | Unreleased |
+| Jun 30, 2025 | Jul 9, 2025  | 2.70.0 | Unreleased |
+| Jul 14, 2025 | Jul 23, 2025 | 2.70.0 | Unreleased |
+| Jul 28, 2025 | Aug 6, 2025  | 2.71.0 | Unreleased |
+| Aug 11, 2025 | Aug 20, 2025 | 2.72.0 | Unreleased |
+| Aug 25, 2025 | Sep 3, 2025  | 2.73.0 | Unreleased |
+| Sep 8, 2025  | Sep 17, 2025 | 2.74.0 | Unreleased |
+| Sep 22, 2025 | Oct 1, 2025  | 2.75.0 | Unreleased |
+| Oct 6, 2025  | Oct 15, 2025 | 2.76.0 | Unreleased |
+| Oct 20, 2025 | Oct 29, 2025 | 2.77.0 | Unreleased |
+| Nov 3, 2025  | Nov 12, 2025 | 2.78.0 | Unreleased |
+| Nov 17, 2025 | Dec 3, 2025* | 2.79.0 | Unreleased |
+| Dec 8, 2025  | Dec 17, 2025 | 2.80.0 | Unreleased |
+| Dec 22, 2025 | Jan 7, 2026* | 2.81.0 | Unreleased |
+
+*3-week cycles for Thanksgiving and Christmas/New Year’s
 
 ## Rotation
 
