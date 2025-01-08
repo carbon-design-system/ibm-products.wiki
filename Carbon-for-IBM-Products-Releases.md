@@ -6,12 +6,13 @@ For Carbon for IBM Products v1, which is now in its maintenance phase, `minor` a
 
 | Code freeze  | Release date | Version | Status |
 | :----------- | :----------- | :------ | :----- |
-| Dec 23, 2024 | Jan 8, 2024  | 2.57.0 | **Prerelease** |
+| Jan 13, 2025 | Jan 22, 2025  | 2.58.0 | **Prerelease** |
 
 ### 2025
 
 | Code freeze  | Release date | Version | Status |
 | :----------- | :----------- | :------ | :----- |
+| Dec 23, 2024 | Jan 8, 2025  | 2.57.0 | Released   |
 | Jan 13, 2025 | Jan 22, 2025 | 2.58.0 | Unreleased |
 | Jan 27, 2025 | Feb 5, 2025  | 2.59.0 | Unreleased |
 | Feb 10, 2025 | Feb 19, 2025 | 2.60.0 | Unreleased |
