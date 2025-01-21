@@ -20,18 +20,18 @@ For Carbon for IBM Products v1, which is now in its maintenance phase, `minor` a
 | Jun 2, 2025  | Jun 11, 2025 | 2.68.0 | Unreleased |
 | Jun 16, 2025 | Jun 25, 2025 | 2.69.0 | Unreleased |
 | Jun 30, 2025 | Jul 9, 2025  | 2.70.0 | Unreleased |
-| Jul 14, 2025 | Jul 23, 2025 | 2.70.0 | Unreleased |
-| Jul 28, 2025 | Aug 6, 2025  | 2.71.0 | Unreleased |
-| Aug 11, 2025 | Aug 20, 2025 | 2.72.0 | Unreleased |
-| Aug 25, 2025 | Sep 3, 2025  | 2.73.0 | Unreleased |
-| Sep 8, 2025  | Sep 17, 2025 | 2.74.0 | Unreleased |
-| Sep 22, 2025 | Oct 1, 2025  | 2.75.0 | Unreleased |
-| Oct 6, 2025  | Oct 15, 2025 | 2.76.0 | Unreleased |
-| Oct 20, 2025 | Oct 29, 2025 | 2.77.0 | Unreleased |
-| Nov 3, 2025  | Nov 12, 2025 | 2.78.0 | Unreleased |
-| Nov 17, 2025 | Dec 3, 2025* | 2.79.0 | Unreleased |
-| Dec 8, 2025  | Dec 17, 2025 | 2.80.0 | Unreleased |
-| Dec 22, 2025 | Jan 7, 2026* | 2.81.0 | Unreleased |
+| Jul 14, 2025 | Jul 23, 2025 | 2.71.0 | Unreleased |
+| Jul 28, 2025 | Aug 6, 2025  | 2.72.0 | Unreleased |
+| Aug 11, 2025 | Aug 20, 2025 | 2.73.0 | Unreleased |
+| Aug 25, 2025 | Sep 3, 2025  | 2.74.0 | Unreleased |
+| Sep 8, 2025  | Sep 17, 2025 | 2.75.0 | Unreleased |
+| Sep 22, 2025 | Oct 1, 2025  | 2.76.0 | Unreleased |
+| Oct 6, 2025  | Oct 15, 2025 | 2.77.0 | Unreleased |
+| Oct 20, 2025 | Oct 29, 2025 | 2.78.0 | Unreleased |
+| Nov 3, 2025  | Nov 12, 2025 | 2.79.0 | Unreleased |
+| Nov 17, 2025 | Dec 3, 2025* | 2.80.0 | Unreleased |
+| Dec 8, 2025  | Dec 17, 2025 | 2.81.0 | Unreleased |
+| Dec 22, 2025 | Jan 7, 2026* | 2.82.0 | Unreleased |
 
 *3-week cycles for Thanksgiving and Christmas/New Year’s
 
