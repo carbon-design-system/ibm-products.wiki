@@ -10,8 +10,8 @@ For Carbon for IBM Products v1, which is now in its maintenance phase, `minor` a
 | Jan 13, 2025 | Jan 22, 2025 | 2.58.0 | Released |
 | Jan 27, 2025 | Feb 5, 2025  | 2.59.0 | Released |
 | Feb 10, 2025 | Feb 19, 2025 | 2.60.0 | Released |
-| Feb 24, 2025 | Mar 5, 2025  | 2.61.0 | **Released** |
-| Mar 10, 2025 | Mar 19, 2025 | 2.62.0 | Unreleased |
+| Feb 24, 2025 | Mar 5, 2025  | 2.61.0 | Released |
+| Mar 10, 2025 | Mar 19, 2025 | 2.62.0 | **Prerelease** |
 | Mar 24, 2025 | Apr 2, 2025  | 2.63.0 | Unreleased |
 | Apr 7, 2025  | Apr 16, 2025 | 2.64.0 | Unreleased |
 | Apr 21, 2025 | Apr 30, 2025 | 2.65.0 | Unreleased |
