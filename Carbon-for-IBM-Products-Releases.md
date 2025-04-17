@@ -1,6 +1,6 @@
 The Carbon for IBM Products library follows a bi-weekly release schedule. A `minor` release will be published every other week, with `patch` releases for hotfixes as needed.
 
-For Carbon for IBM Products v1, which is now in its maintenance phase, `minor` and `patch` versions will be released as needed.
+Please note that the 1.x version reached end of support in October 2024.
 
 ## Schedule
 
