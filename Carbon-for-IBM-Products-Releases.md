@@ -15,8 +15,8 @@ Please note that the 1.x version reached end of support in October 2024.
 | Mar 24, 2025 | Apr 2, 2025  | 2.63.0 | Released |
 | Apr 7, 2025  | Apr 16, 2025 | 2.64.0 | Released |
 | Apr 21, 2025 | Apr 30, 2025 | 2.65.0 | Released |
-| May 5, 2025  | May 14, 2025 | 2.66.0 | **Released** |
-| May 19, 2025 | May 28, 2025 | 2.67.0 | Unreleased |
+| May 5, 2025  | May 14, 2025 | 2.66.0 | Released |
+| May 19, 2025 | May 28, 2025 | 2.67.0 | **Prerelease** |
 | Jun 2, 2025  | Jun 11, 2025 | 2.68.0 | Unreleased |
 | Jun 16, 2025 | Jun 25, 2025 | 2.69.0 | Unreleased |
 | Jun 30, 2025 | Jul 9, 2025  | 2.70.0 | Unreleased |
