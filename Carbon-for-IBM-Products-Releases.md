@@ -45,3 +45,22 @@ Refer to the [Publishing Release docs](https://github.com/carbon-design-system/i
 | Beta | David | Elysia | Afsal |
 | Gamma | Elysia | Amal | Anamika |
 | Delta | Amal | Matt | Sinta |
+
+## Rotation forecast
+
+| Start date | Team |
+| :--------- | :--- |
+| June 16, 2025 | Alpha |
+| June 30, 2025 | Beta |
+| July 14, 2025 | Gamma |
+| July 28, 2025 | Delta |
+| Aug 11, 2025 | Alpha |
+| Aug 25, 2025 | Beta |
+| Sep 8, 2025  | Gamma |
+| Sep 22, 2025 | Delta |
+| Oct 6, 2025  | Alpha |
+| Oct 20, 2025 | Beta |
+| Nov 3, 2025  | Gamma |
+| Nov 17, 2025 | Delta |
+| Dec 8, 2025  | Alpha |
+| Dec 22, 2025 | Beta |
