@@ -41,7 +41,7 @@ Refer to the [Publishing Release docs](https://github.com/carbon-design-system/i
 
 | Codename | Lead | Co-lead | Sidekick |
 | :--- | :----| :------- | :----- |
-| Alpha | Matt | David| Nandan |
+| Alpha | Matt | David| Jeff |
 | Beta | David | Elysia | Afsal |
 | Gamma | Elysia | Amal | Anamika |
-| Delta | Amal | Matt | Sangeetha |
+| Delta | Amal | Matt | Sinta |
