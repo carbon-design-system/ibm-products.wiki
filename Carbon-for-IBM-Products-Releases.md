@@ -21,19 +21,21 @@ Please note that the 1.x version reached end of support in October 2024.
 | Jun 16, 2025 | Jun 25, 2025 | 2.69.0 | Released |
 | Jun 30, 2025 | Jul 9, 2025  | 2.70.0 | Released |
 | Jul 14, 2025 | Jul 23, 2025 | 2.71.0 | **Released** |
-| Jul 28, 2025 | Aug 6, 2025  | 2.72.0 | Unreleased |
-| Aug 11, 2025 | Aug 20, 2025 | 2.73.0 | Unreleased |
-| Aug 25, 2025 | Sep 3, 2025  | 2.74.0 | Unreleased |
-| Sep 8, 2025  | Sep 17, 2025 | 2.75.0 | Unreleased |
-| Sep 22, 2025 | Oct 1, 2025  | 2.76.0 | Unreleased |
-| Oct 6, 2025  | Oct 15, 2025 | 2.77.0 | Unreleased |
-| Oct 20, 2025 | Oct 29, 2025 | 2.78.0 | Unreleased |
-| Nov 3, 2025  | Nov 12, 2025 | 2.79.0 | Unreleased |
-| Nov 17, 2025 | Dec 3, 2025* | 2.80.0 | Unreleased |
-| Dec 8, 2025  | Dec 17, 2025 | 2.81.0 | Unreleased |
-| Dec 22, 2025 | Jan 7, 2026* | 2.82.0 | Unreleased |
+| Aug 4, 2025* | Aug 6, 2025  | 2.72.0 | Unreleased |
+| Aug 18, 2025 | Aug 20, 2025 | 2.73.0 | Unreleased |
+| Sep 2, 2025† | Sep 3, 2025  | 2.74.0 | Unreleased |
+| Sep 15, 2025 | Sep 17, 2025 | 2.75.0 | Unreleased |
+| Sep 29, 2025 | Oct 1, 2025  | 2.76.0 | Unreleased |
+| Oct 13, 2025 | Oct 15, 2025 | 2.77.0 | Unreleased |
+| Oct 27, 2025 | Oct 29, 2025 | 2.78.0 | Unreleased |
+| Nov 10, 2025 | Nov 12, 2025 | 2.79.0 | Unreleased |
+| Dec 1, 2025‡ | Dec 3, 2025  | 2.80.0 | Unreleased |
+| Dec 15, 2025 | Dec 17, 2025 | 2.81.0 | Unreleased |
+| Dec 22, 2025‡ | Jan 7, 2026 | 2.82.0 | Unreleased |
 
-*3-week cycles for Thanksgiving and Christmas/New Year’s
+*Start of shortened code freeze period<br/>
+†Offset for Labor Day<br/>
+‡3-week cycles for Thanksgiving and Christmas/New Year’s
 
 ## Rotation
 
@@ -48,19 +50,16 @@ Refer to the [Publishing Release docs](https://github.com/carbon-design-system/i
 
 ## Rotation forecast
 
-| Start date | Team |
-| :--------- | :--- |
-| June 16, 2025 | Alpha |
-| June 30, 2025 | Beta |
-| July 14, 2025 | Gamma |
-| July 28, 2025 | Delta |
-| Aug 11, 2025 | Alpha |
-| Aug 25, 2025 | Beta |
-| Sep 8, 2025  | Gamma |
-| Sep 22, 2025 | Delta |
-| Oct 6, 2025  | Alpha |
-| Oct 20, 2025 | Beta |
-| Nov 3, 2025  | Gamma |
-| Nov 17, 2025 | Delta |
-| Dec 8, 2025  | Alpha |
-| Dec 22, 2025 | Beta |
+| Release  | Team  |
+| :------- | :---- |
+| 2.72.0   | Delta |
+| 2.73.0   | Alpha |
+| 2.74.0   | Beta  |
+| 2.75.0   | Gamma |
+| 2.76.0   | Delta |
+| 2.77.0   | Alpha |
+| 2.78.0   | Beta  |
+| 2.79.0   | Gamma |
+| 2.80.0   | Delta |
+| 2.81.0   | Alpha |
+| 2.82.0   | Beta  |
