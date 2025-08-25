@@ -44,8 +44,8 @@ Refer to the [Publishing Release docs](https://github.com/carbon-design-system/i
 | Codename | Lead | Co-lead | Sidekick |
 | :--- | :----| :------- | :----- |
 | Alpha | Matt | David| Jeff |
-| Beta | David | Elysia | Afsal |
-| Gamma | Elysia | Amal | Anamika |
+| Beta | David | Jeff | Afsal |
+| Gamma | Sinta | Amal | Anamika |
 | Delta | Amal | Matt | Sinta |
 
 ## Rotation forecast
