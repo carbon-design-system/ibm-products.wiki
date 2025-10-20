@@ -52,10 +52,10 @@ Refer to the [Publishing Release docs](https://github.com/carbon-design-system/i
 
 | Release  | Team  |
 | :------- | :---- |
-| 2.77.0   | Alpha |
 | 2.78.0   | Beta  |
 | 2.79.0   | Gamma |
 | 2.80.0   | Delta |
 | 2.81.0   | Alpha |
 | 2.82.0   | Beta  |
 | 2.83.0   | Gamma  |
+| 2.84.0   | Delta  |
