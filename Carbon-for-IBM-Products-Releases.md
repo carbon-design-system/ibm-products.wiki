@@ -43,8 +43,8 @@ Refer to the [Publishing Release docs](https://github.com/carbon-design-system/i
 
 | Codename | Lead | Co-lead | Sidekick |
 | :--- | :----| :------- | :----- |
-| Alpha | Matt | David| Jeff |
-| Beta | David | Jeff | Afsal |
+| Alpha | Matt | David| Jeff/Paul |
+| Beta | David | Jeff/Paul | Afsal |
 | Gamma | Sinta | Amal | Anamika |
 | Delta | Amal | Matt | Sinta |
 
