@@ -31,7 +31,7 @@ Please note that the 1.x version reached end of support in October 2024.
 | Nov 10, 2025 | Nov 12, 2025 | 2.79.0 | Unreleased |
 | Dec 1, 2025‡ | Dec 3, 2025  | 2.80.0 | Unreleased |
 | Dec 15, 2025 | Dec 17, 2025 | 2.81.0 | Unreleased |
-| Dec 22, 2025‡ | Jan 7, 2026 | 2.82.0 | Unreleased |
+| Jan 5, 2025‡ | Jan 7, 2026 | 2.82.0 | Unreleased |
 
 *Start of shortened code freeze period<br/>
 †Offset for Labor Day<br/>
