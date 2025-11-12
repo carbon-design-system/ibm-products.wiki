@@ -46,8 +46,8 @@ Please note that the 1.x version reached end of support in October 2024.
 
 Refer to the [Publishing Release docs](https://github.com/carbon-design-system/ibm-products/blob/main/docs/guides/publishing-releases.md#process) for guides on how to perform each release process.
 
-| Codename | Lead | Co-lead | Sidekick |
-| :--- | :----| :------- | :----- |
+| Codename | Lead | Co-lead |
+| :--- | :----| :------- |
 | Alpha | David | Afsal |
 | Beta | Jeff | David |
 | Gamma | Sinta | Anamika |
