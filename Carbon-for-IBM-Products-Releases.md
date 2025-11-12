@@ -48,10 +48,10 @@ Refer to the [Publishing Release docs](https://github.com/carbon-design-system/i
 
 | Codename | Lead | Co-lead | Sidekick |
 | :--- | :----| :------- | :----- |
-| Alpha | Matt | David| Jeff/Paul |
-| Beta | David | Jeff/Paul | Afsal |
-| Gamma | Sinta | Amal | Anamika |
-| Delta | Amal | Matt | Sinta |
+| Alpha | David | Afsal |
+| Beta | Jeff | David |
+| Gamma | Sinta | Anamika |
+| Delta | Amal | Sinta |
 
 ## Rotation forecast
 
