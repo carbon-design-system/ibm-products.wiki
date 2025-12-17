@@ -6,7 +6,7 @@ Please note that the 1.x version reached end of support in October 2024.
 
 | Code freeze  | Release date | Version | Status  |
 | :----------- | :----------- | :------ | :------ |
-| Dec 15, 2025 | Dec 17, 2025 | 2.81.0 | Unreleased |
+| Dec 22, 2025 | Dec 23, 2025 | 2.81.0 | Unreleased |
 | Jan 5, 2025‡ | Jan 7, 2026 | 2.82.0 | Unreleased |
 
 ## Previous releases
