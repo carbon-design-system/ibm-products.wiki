@@ -6,27 +6,18 @@ Please note that the 1.x version reached end of support in October 2024.
 
 | Code freeze  | Release date | Version | Status  |
 | :----------- | :----------- | :------ | :------ |
-| Feb 16, 2026 | Feb 18, 2026  | 2.84.0 | **Released** |
 | Mar 02, 2026 | Mar 04, 2026  | 2.85.0 | Not released |
 | Mar 16, 2026 | Mar 18, 2026. | 2.86.0 | Not released |
 | Mar 30, 2026 | Apr 01, 2026. | 2.87.0 | Not released |
 | Apr 13, 2026 | Apr 15, 2026. | 2.88.0 | Not released |
 | Apr 27, 2026 | Apr 29, 2026. | 2.89.0 | Not released |
-| May 11, 2026 | May 13, 2026. | 2.90.0 | Not released |
-| May 25, 2026 | May 27, 2026. | 2.91.0 | Not released |
-| Jun 08, 2026 | Jun 10, 2026. | 2.92.0 | Not released |
-| Jun 22, 2026 | Jun 24, 2026. | 2.93.0 | Not released |
-| Jul 06, 2026 | Jul 08, 2026. | 2.94.0 | Not released |
-| Jul 20, 2026 | Jul 22, 2026. | 2.95.0 | Not released |
-| Aug 03, 2026 | Aug 05, 2026. | 2.96.0 | Not released |
-| Aug 17, 2026 | Aug 19, 2026. | 2.97.0 | Not released |
-| Aug 31, 2026 | Sep 02, 2026. | 2.98.0 | Not released |
-| Sep 14, 2026 | Sep 16, 2026. | 2.99.0 | Not released |
+
 
 ## Previous releases
 
 | Code freeze  | Release date | Version | Status  |
 | :----------- | :----------- | :------ | :------ |
+| Feb 16, 2026 | Feb 18, 2026  | 2.84.0 | **Released**|
 | Feb 02, 2026‡ | Feb 04, 2026 | 2.83.0 | Released |
 | Jan 19, 2026‡ | Jan 21, 2026 | 2.82.0 | Released |
 | Dec 30, 2025‡ | Jan 7, 2026  | 2.81.0 | Released |
