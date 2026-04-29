@@ -8,7 +8,11 @@ Please note that the 1.x version reached end of support in October 2024.
 | :----------- | :----------- | :------ | :------ |
 | Apr 27, 2026 | Apr 29, 2026. | 2.89.0 | Not released |
 | May 11, 2026 | May 13, 2026. | 2.90.0 | Not released |
-
+| May 25, 2026 | May 27, 2026. | 2.91.0 | Not released |
+| Jun 08, 2026 | Jun 10, 2026. | 2.92.0 | Not released |
+| Jun 22, 2026 | Jun 24, 2026. | 2.93.0 | Not released |
+| Jul 06, 2026 | Jul 08, 2026. | 2.94.0 | Not released |
+| Jul 20, 2026 | Jul 22, 2026. | 2.95.0 | Not released |
 
 ## Previous releases
 
