@@ -16,7 +16,7 @@ Please note that the 1.x version reached end of support in October 2024.
 
 | Code freeze  | Release date | Version | Status  |
 | :----------- | :----------- | :------ | :------ |
-| Jun 08, 2026 | Jun 10, 2026. | 2.93.0 | **Released** |
+| Jun 22, 2026 | Jun 24, 2026. | 2.93.0 | **Released** |
 | Jun 08, 2026 | Jun 10, 2026. | 2.92.0 | Released |
 | May 25, 2026 | May 27, 2026. | 2.91.0 | Released |
 | May 11, 2026 | May 13, 2026. | 2.90.0 | Released |
