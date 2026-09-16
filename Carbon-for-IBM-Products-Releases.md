@@ -6,13 +6,14 @@ Please note that the 1.x version reached end of support in October 2024.
 
 | Code freeze  | Release date | Version | Status  |
 | :----------- | :----------- | :------ | :------ |
-| Sep 14, 2026 | Sep 16, 2026. | 2.99.0 | To be released |
+| Sep 28, 2026 | Sep 30, 2026. | 2.100.0 | To be released |
 
 ## Previous releases
 
 | Code freeze  | Release date | Version | Status  |
 | :----------- | :----------- | :------ | :------ |
-| Aug 31, 2026 | Sep 02, 2026. | 2.98.0 | **Released** |
+| Sep 14, 2026 | Sep 16, 2026. | 2.99.0 | **Released** |
+| Aug 31, 2026 | Sep 02, 2026. | 2.98.0 | Released |
 | Aug 17, 2026 | Aug 19, 2026. | 2.97.0 | Released |
 | Aug 03, 2026 | Aug 06, 2026. | 2.96.0 | Released |
 | Jul 20, 2026 | Jul 22, 2026. | 2.95.0 | Released |
@@ -74,7 +75,7 @@ Refer to the [Publishing Release docs](https://github.com/carbon-design-system/i
 
 | Release  | Team  |
 | :------- | :---- |
-| 2.97.0   | Alpha |
-| 2.98.0   | Beta  |
-| 2.95.0   | Gamma  |
-| 2.96.0   | Delta  |
+| 2.101.0   | Alpha |
+| 2.102.0   | Beta  |
+| 2.99.0   | Gamma  |
+| 2.100.0   | Delta  |
