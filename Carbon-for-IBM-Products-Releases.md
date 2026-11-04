@@ -6,7 +6,6 @@ Please note that the 1.x version reached end of support in October 2024.
 
 | Code freeze  | Release date | Version | Status  |
 | :----------- | :----------- | :------ | :------ |
-| Oct 26, 2026 | Oct 28, 2026. | 2.102.0 | To be released |
 | Nov 09, 2026 | Nov 11, 2026. | 2.103.0 | To be released |
 | Nov 23, 2026 | Nov 25, 2026. | 2.104.0 | To be released |
 | Dec 07, 2026 | Dec 09, 2026. | 2.105.0 | To be released |
@@ -16,7 +15,8 @@ Please note that the 1.x version reached end of support in October 2024.
 
 | Code freeze  | Release date | Version | Status  |
 | :----------- | :----------- | :------ | :------ |
-| Oct 12, 2026 | Oct 14, 2026. | 2.101.0 | **Released** |
+| Oct 26, 2026 | Oct 28, 2026. | 2.102.0 | **Released** |
+| Oct 12, 2026 | Oct 14, 2026. | 2.101.0 | Released |
 | Sep 28, 2026 | Sep 30, 2026. | 2.100.0 | Released |
 | Sep 14, 2026 | Sep 16, 2026. | 2.99.0 | Released |
 | Aug 31, 2026 | Sep 02, 2026. | 2.98.0 | Released |
